@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Event API offers different functionalities to manage events for people with similar interests to gather around. Each event contains information about topics, time, location, requirements, participating users. Events can be created, joined, recorded and rated by users. Event API provide search functionality for users who's looking for events with interesting topic. This search functionality provide multiple filter options such as location, time, topic and organizer's infomation to get more precise results. Also, Event API can do recommendations to users based on their information and history of attending events. Developers can use this API to create meeting applications with different topics such as music, sports, techical salons, etc.
 
 Our API is an API for people who have common interests and hobbies to meet in real life.
 
