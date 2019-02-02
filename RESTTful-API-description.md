@@ -228,6 +228,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 Our selected API is facebook's Grap API, where the user is able to create events and other people are able to see the event and whether they want to join or not. The API is related to our project by having a similar structure. In the both API's the user is able to create events, join them and also delete. But our events are mainly related to music, where the Facebook API the user is able to create any kind of event.
 
 
+<h2>Graph API functionality</h2>
+Defintion of 
+
+
+
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
