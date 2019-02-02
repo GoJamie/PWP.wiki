@@ -271,7 +271,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API uses|Bangju Wang|1 hours|
-|Related Work|Nechir Salimi|1 hours|
-|Overview|Hao Ban|0.5 hours|
-|Main concepts and relations|Team Work|2 hours|
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |

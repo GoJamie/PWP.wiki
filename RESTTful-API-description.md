@@ -139,7 +139,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2:  ![relation_diagram](/Users/gojamie/Documents/PWP.wiki/image/relation_diagram.jpeg)
 
 
 
@@ -239,8 +239,7 @@ The main client of the API is facebooked themselves. With the API the users can 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
-||||
+|API uses|Bangju Wang|1 hours|
+|Related Work|Nechir Salimi|1 hours|
+|Overview|Hao Ban|0.5 hours|
+|Main concepts and relations|Team Work|2 hours|
