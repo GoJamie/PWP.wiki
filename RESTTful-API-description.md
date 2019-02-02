@@ -232,8 +232,7 @@ Our selected API is facebook's Grap API, where the user is able to create events
 
 <h2>Graph API functionality</h2>
 
-Definition of Graph API is an API that models the data in terms of nodes and edges(object and relationships), which allows the client for interacting with multiple nodes in a single request. For example, the excited server holds data on authors, blog post and comments, where the client wants to get the author and comments for a spesifc blog post. In this case the REST API would have to create 3 http request /post/1, /author/5 and /post/1/comments. The client would do the same operation with Graph API by formulating the call so three resources would get pulled at once.
-
+Definition of Graph API is an API that models the data in terms of nodes and edges(object and relationships), which allows the client for interacting with multiple nodes in a single request. For example, the excited server holds data on authors, blog post and comments, where the client wants to get the author and comments for a specific blog post. In this case, the REST API would have to create 3 HTTP request /post/1, /author/5 and /post/1/comments. The client would do the same operation with Graph API by formulating the call so three resources would get pulled at once. The client has also more control over the response schema just like the GraphQL.
 
 
 
