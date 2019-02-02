@@ -93,6 +93,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
+Our API is an API for people who have common interests and hobbies to meet in real life.
+
 ## Main concepts and relations
 ---
 <details>
