@@ -211,9 +211,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 You can get a maximum of <strong>2.5 points</strong> in this secton:
 <ul>
 <li>The selected API is similar or related to the project topic: <strong>0.5</strong></li>
-<p>
-Our selected API is faceook's Grap API, where the user is able to create events and other people are able see the event and wether they want to join or not. 
-</p>
 <li>The API classified correctly, and is described in terms of offered functionality: <strong>1.0</strong></li>
 <li>An example of a client that uses this API is provided, explaining briefly what it does: <strong>0.5</strong></li>
 <li>An additional API is provided <strong>0.5</strong></li>
@@ -226,7 +223,9 @@ Our selected API is faceook's Grap API, where the user is able to create events 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *
+<h2>The selected API is similar or related to the project topic</h2>
+Our selected API is facebook's Grap API, where the user is able to create events and other people are able to see the event and whether they want to join or not. The API is related to our project by having a similar structure. In the both API's the user is able to create events, join them and also delete. But our events are mainly related to music, where the Facebook API the user is able to create any kind of event.*
 
 
 
