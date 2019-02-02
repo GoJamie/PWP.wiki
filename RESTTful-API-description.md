@@ -235,8 +235,8 @@ Our selected API is facebook's Grap API, where the user is able to create events
 Definition of Graph API is an API that models the data in terms of nodes and edges(object and relationships), which allows the client for interacting with multiple nodes in a single request. For example, the excited server holds data on authors, blog post and comments, where the client wants to get the author and comments for a specific blog post. In this case, the REST API would have to create 3 HTTP request /post/1, /author/5 and /post/1/comments. The client would do the same operation with Graph API by formulating the call so three resources would get pulled at once. The client has also more control over the response schema just like the GraphQL.
 
 
-
-
+<h2>Client example</h2>
+The main client of the API is facebooked themselves. With the API the users can create an event by giving the subject, location, description, time and whether the event is public or private. After the event has been created other users are able to see the events and also can join the event based on their taste. Our additional API would be People API which is created by NationBuilder, that could be used for meeting people for specific purposes.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
