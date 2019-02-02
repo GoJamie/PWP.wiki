@@ -237,6 +237,7 @@ Definition of Graph API is an API that models the data in terms of nodes and edg
 
 <h2>Client example</h2>
 The main client of the API is facebooked themselves. With the API the users can create an event by giving the subject, location, description, time and whether the event is public or private. After the event has been created other users are able to see the events and also can join the event based on their taste. Our additional API would be People API which is created by NationBuilder, that could be used for meeting people for specific purposes.
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
