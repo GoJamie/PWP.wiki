@@ -1,7 +1,5 @@
 | Programmable Web Project | *Spring 2019* |
-| --- | --- |
 | Evaluation Mode | 6 Deliverables |
-| --- | --- |
 | Project Name | Music API |
 | --- | --- |
 | Author 1 Name | Bangju Wang |
