@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: 
+:pencil2: *Write here your text*
 <summary>
 Event API offers different functionalities to manage events for people with similar interests to gather around. Each event contains information about topics, time, location, requirements and participating users. Events can be created, joined, recorded and rated by users. Event API provide search functionality for users who's looking for events with interesting topic. This search functionality provide multiple filter options such as location, time, topic and organizer's infomation to get more precise results. Also, Event API can do recommendations to users based on their information and history of attending events. Developers can use this API to create meeting applications with different topics such as music, sports, techical salons, etc. Our API is an API for people who have common interests and hobbies to meet in real life.
 </summary>
@@ -142,7 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: 
+:pencil2: *Write here your text*
 
 <summary>
 Event API combines events with users. Users have different attributes to store name, location, picture, history and interests. Users also can choose their hobbies and location as their labels in order to get acquainted with people who have some interests and are in the same city. We also can recommend new friends to users according to labels. Users can choose whether to open historical events and search history which helps us recommend events that match their interests to them. These attributes are closely related to the user's information acquisition.
@@ -189,8 +189,11 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 :pencil2: *Write here your text*
-
-
+<summary>
+People use the event API to create different activities based on different interests and hobbies. We created multiple clients by using the event API. For example, music client and sport client are used to explain this. 
+Client includes topics, time, location, requirements and participating users. Music client has different topics as classical music, concert musician recruitment and pop music exercises, etc. We can also add a work display function based on the characteristics of the music event. Sport client are prepared for those who like sports to meet group activities. 
+For sports activities need many people to participate such as basketball, football and volleyball, the sport event is set to provide convenience for them.
+</summary>
 
 ## Related work
 ---
