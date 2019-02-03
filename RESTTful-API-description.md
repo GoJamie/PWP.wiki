@@ -148,9 +148,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 Event API combines events with users. Users have different attributes to store name, location, picture, history and interests. Users also can choose their hobbies and location as their labels in order to get acquainted with people who have some interests and are in the same city. We also can recommend new friends to users according to labels. Users can choose whether to open historical events and search history which helps us recommend events that match their interests to them. These attributes are closely related to the user's information acquisition.
 Each event contains information about topics, time, location, requirements and participating users. Each user can select 0 or more events, but each event must have at least one user to participate. Users can choose to create an event or join an existing event. The creator of the event can manage the event after creating.
 </summary>
-<summary>
-Here is the relation diagram among concepts.
-</summary>
+
 ![relation_diagram](https://github.com/GoJamie/PWP/blob/master/relationship.jpeg)
 
 ## API uses
