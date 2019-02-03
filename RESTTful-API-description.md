@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: 
 <summary>
-Event API offers different functionalities to manage events for people with similar interests to gather around. Each event contains information about topics, time, location, requirements, participating users. Events can be created, joined, recorded and rated by users. Event API provide search functionality for users who's looking for events with interesting topic. This search functionality provide multiple filter options such as location, time, topic and organizer's infomation to get more precise results. Also, Event API can do recommendations to users based on their information and history of attending events. Developers can use this API to create meeting applications with different topics such as music, sports, techical salons, etc. Our API is an API for people who have common interests and hobbies to meet in real life.
+Event API offers different functionalities to manage events for people with similar interests to gather around. Each event contains information about topics, time, location, requirements and participating users. Events can be created, joined, recorded and rated by users. Event API provide search functionality for users who's looking for events with interesting topic. This search functionality provide multiple filter options such as location, time, topic and organizer's infomation to get more precise results. Also, Event API can do recommendations to users based on their information and history of attending events. Developers can use this API to create meeting applications with different topics such as music, sports, techical salons, etc. Our API is an API for people who have common interests and hobbies to meet in real life.
 </summary>
 
 ## Main concepts and relations
@@ -144,6 +144,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: 
 
+<summary>
+Event API combines events with users. Users have different attributes to store name, location, picture, history and interests. Users also can choose their hobbies and location as their labels in order to get acquainted with people who have some interests and are in the same city. We also can recommend new friends to users according to labels. Users can choose whether to open historical events and search history which helps us recommend events that match their interests to them. These attributes are closely related to the user's information acquisition.
+Each event contains information about topics, time, location, requirements and participating users. Each user can select 0 or more events, but each event must have at least one user to participate. Users can choose to create an event or join an existing event. The creator of the event can manage the event after creating.
+</summary>
+Here is the relation diagram among concepts.
 ![relation_diagram](https://github.com/GoJamie/PWP/blob/master/relationship.jpeg)
 
 ## API uses
