@@ -142,7 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2:  ![relation_diagram](/Users/gojamie/Documents/PWP.wiki/image/relation_diagram.jpeg)
 
-
+![relation_diagram](https://github.com/GoJamie/PWP/blob/master/relationship.jpeg)
 
 ## API uses
 ---
