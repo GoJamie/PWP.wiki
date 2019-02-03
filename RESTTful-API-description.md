@@ -149,7 +149,7 @@ Event API combines events with users. Users have different attributes to store n
 Each event contains information about topics, time, location, requirements and participating users. Each user can select 0 or more events, but each event must have at least one user to participate. Users can choose to create an event or join an existing event. The creator of the event can manage the event after creating.
 </summary>
 
-![relation_diagram](https://github.com/GoJamie/PWP/blob/master/relationship.jpeg)
+![RelationShip](https://github.com/GoJamie/PWP/blob/master/NewRelation.jpeg)
 
 ## API uses
 ---
