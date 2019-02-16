@@ -257,5 +257,5 @@ The main client of the API is facebooked themselves. With the API the users can 
 |:------: |:----------:|:----------------:|
 |API uses|Bangju Wang|1 hours|
 |Related Work|Nechir Salimi|1 hours|
-|Overview|Hao Ban|0.5 hours|
-|Main concepts and relations|Team Work|2 hours|
+|Overview|Hao Ban|1 hours|
+|Main concepts and relations|Team Work|2.5 hours|
