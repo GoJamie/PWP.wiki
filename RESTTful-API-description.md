@@ -190,9 +190,11 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 :pencil2: *Write here your text*
 <summary>
+
 People use the event API to create different activities based on different interests and hobbies. We created multiple clients by using the event API. For example, music client and sport client are used to explain this. 
-Client includes topics, time, location, requirements and participating users. Music client has different topics as classical music, concert musician recruitment and pop music exercises, etc. We can also add a work display function based on the characteristics of the music event. Sport client are prepared for those who like sports to meet group activities. 
-For sports activities need many people to participate such as basketball, football and volleyball, the sport event is set to provide convenience for them.
+Client includes topics, time, location, requirements and participating users. Actually, the client can be a music software. The API in music software has different topics as classical music, concert musician recruitment and pop music exercises, etc. We can also add a performance display function based on the characteristics of the music event. 
+
+Outdoor sports software can be another client which uses our event API. The API in sport is prepared for those who like sports to meet group activities. For sports activities need many people to participate such as basketball, football and volleyball, the sport event is set to provide convenience for them.
 </summary>
 
 ## Related work
