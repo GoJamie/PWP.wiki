@@ -116,7 +116,7 @@ Description: The Event table stores the event id, creator id, and other informat
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||Primary_key|Unique|| 
-|name|String|32|Primary_key|Unique & Not Null|| 
+|name|String|32||Unique & Not Null|| 
 |description|String|256||Not Null|| 
 |history|Boolean|||Not Null|| 
 |place|String|32|||| 
@@ -152,7 +152,8 @@ Description: The Login table stores the user name and user password. It includes
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|username|String|32|primary_key & foreign_key|Index|User.name| 
+|id|Integer||primary_key & foreign_key|Index|User.id| 
+|username|String|32||Index|| 
 |password_hash|String|128|||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
