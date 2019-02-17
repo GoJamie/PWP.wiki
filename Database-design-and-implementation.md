@@ -130,6 +130,9 @@ Description: The event table stores the event id, creator id, and other informat
 |User_id|||||| 
 |Event_id|||||| 
 
+Table_Name: User
+
+Description: The user table stores the user id, user name, user location and user picture. It includes User_name as primary key and User_password as foregin key. The password storage should be encrypted. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
