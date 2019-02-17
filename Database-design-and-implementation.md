@@ -122,21 +122,24 @@ You can get a maximum of 3 points after completing this section.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|item_id|||||| 
+|User_id|||||| 
 |Event_id|||||| 
-|Event_name|||||| 
-|Event_creatorId|||||| 
-|Event_description|||||| 
-|Event_time|||||| 
-|Event_place|||||| 
-|Event_location|||||| 
+
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |User_id|||||| 
 |User_name|||||| 
-|User_password|||||| 
 |User_location|||||| 
+|User_picture|||||| 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|User_id|||||| 
+|User_password|||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
