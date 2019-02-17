@@ -110,7 +110,7 @@ You can get a maximum of 3 points after completing this section.
 
 Table name: Event
 
-Description: The Event table stores the event id, creator id, and other information related to the event. It includes event.id as primary key and event.creator_id as foregin key. The structure of this table is as follows.
+Description: The Event table stores the event.id, creator_id, and other information related to the event. It includes event.id as primary key and event.creator_id as foregin key. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -125,7 +125,7 @@ Description: The Event table stores the event id, creator id, and other informat
 
 Table name: Joinedusers
 
-Description: The Joinedusers table stores item_id, user_id and event_id. It includes  user_id and event_id as primary and foregin keys. The structure of this table is as follows.
+Description: The Joinedusers table stores item_id, user_id and event_id. It includes user_id and event_id as primary and foregin keys. User_id is related to id in User table, and event_id is related to id in the Event table. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -135,7 +135,7 @@ Description: The Joinedusers table stores item_id, user_id and event_id. It incl
 
 Table name: User
 
-Description: The User table stores the user id, user name, user location and user picture. It includes User_name as primary key and User_password as foregin key. The password storage should be encrypted. The structure of this table is as follows.
+Description: The User table stores the User.id, User.name, User.location and User.picture. The User.id is the primary key. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -147,7 +147,7 @@ Description: The User table stores the user id, user name, user location and use
 
 Table name: LoginUser
 
-Description: The Login table stores the user name and user password. It includes User_name as primary key and User_password as foregin key. The password storage should be encrypted. The structure of this table is as follows.
+Description: The LoginUser table stores the id, username and password_hash. The LoginUser.id is as primary key and foregin key. The password storage should be encrypted. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
