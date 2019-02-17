@@ -130,8 +130,8 @@ Description: The Joinedusers table stores item_id, user_id and event_id. It incl
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|user_id|Integer||Primary & Foreign_key|Unique & Not Null|User.id| 
-|event_id|Integer||Primary & Foreign_key|Unique & Not Null|Event.id| 
+|user_id|Integer||Primary_key & Foreign_key|Unique & Not Null|User.id| 
+|event_id|Integer||Primary_key & Foreign_key|Unique & Not Null|Event.id| 
 
 Table name: User
 
@@ -140,20 +140,21 @@ Description: The User table stores the user id, user name, user location and use
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|User_id|||||| 
-|User_name|||||| 
-|User_location|||||| 
-|User_picture|||||| 
+|id|Integer||primary_key|Unique & Not Null|| 
+|picture|String|256|||| 
+|name|String|32||Unique & Not Null|| 
+|location|String|32|||| 
 
-Table name: Login
+Table name: LoginUser
 
 Description: The Login table stores the user name and user password. It includes User_name as primary key and User_password as foregin key. The password storage should be encrypted. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|User_name|||||| 
-|User_password|||||| 
+|id|Integer||primary_key & foreign_key||User.id| 
+|username|String|32||Index|| 
+|password_hash|String|128|||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
