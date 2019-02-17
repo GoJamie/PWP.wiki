@@ -107,10 +107,10 @@ You can get a maximum of 3 points after completing this section.
 ---
 
 :pencil2: *The table can have the following structure*
+
 Table_Name: Event
 
-Description: The event table stores attributes about the event id, creator id, and other information related to the event.  
-It includes Event_id as primary key and Event_creatorId as foregin key.
+Description: The event table stores attributes about the event id, creator id, and other information related to the event. It includes Event_id as primary key and Event_creatorId as foregin key.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
