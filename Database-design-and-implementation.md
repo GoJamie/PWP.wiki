@@ -115,24 +115,23 @@ Description: The Event table stores the event id, creator id, and other informat
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer|||unique|| 
+|id|Integer||Primary_key|Unique|| 
 |name|String|32||Unique & Not Null|| 
 |description|String|256||Not Null|| 
 |history|Boolean|||Not Null|| 
 |place|String|32|||| 
 |time|DataTime||||| 
-|creator_id|Integer||||User.id| 
+|creator_id|Integer||Foreign_key||User.id| 
 
-Table name: EventRecord
+Table name: Joinedusers
 
-Description: The EventRecord table stores item_id, user_id and event_id. It includes item_id as primary key, user_id and event_id as foregin keys. The structure of this table is as follows.
+Description: The Joinedusers table stores item_id, user_id and event_id. It includes  user_id and event_id as primary and foregin keys. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Item_id|||||| 
-|User_id|||||| 
-|Event_id|||||| 
+|user_id|Integer||Primary & Foreign_key|Unique & Not Null|User.id| 
+|event_id|Integer||Primary & Foreign_key|Unique & Not Null|Event.id| 
 
 Table name: User
 
