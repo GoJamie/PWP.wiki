@@ -152,7 +152,7 @@ Description: The Login table stores the user name and user password. It includes
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|Integer||primary_key & foreign_key|Index|User.id| 
+|id|Integer||primary_key & foreign_key||User.id| 
 |username|String|32||Index|| 
 |password_hash|String|128|||| 
 
