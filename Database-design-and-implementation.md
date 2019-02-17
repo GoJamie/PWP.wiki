@@ -156,6 +156,8 @@ Description: The Login table stores the user name and user password. It includes
 |username|String|32||Index|| 
 |password_hash|String|128|||| 
 
+
+![Database](https://github.com/GoJamie/PWP/blob/master/database_model.PNG)
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
