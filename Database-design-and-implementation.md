@@ -110,7 +110,7 @@ You can get a maximum of 3 points after completing this section.
 
 Table_Name: Event
 
-Description: The event table stores attributes about the event id, creator id, and other information related to the event. It includes Event_id as primary key and Event_creatorId as foregin key. The structure of this table is as follows.
+Description: The event table stores the event id, creator id, and other information related to the event. It includes Event_id as primary key and Event_creatorId as foregin key. The structure of this table is as follows.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -139,10 +139,14 @@ Description: The event table stores attributes about the event id, creator id, a
 |User_location|||||| 
 |User_picture|||||| 
 
+Table_Name: login
+
+Description: The login table stores the user name and user password. It includes User_name as primary key and User_password as foregin key. The password storage should be encrypted. The structure of this table is as follows.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|User_id|||||| 
+|User_name|||||| 
 |User_password|||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
