@@ -115,13 +115,13 @@ Description: The Event table stores the event id, creator id, and other informat
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|||unique|primary_key| 
-|name|||||| 
-|description|||||| 
-|history|||||| 
-|place|||||| 
-|time|||||| 
-|creator_id|||||| 
+|id|Integer|||unique|| 
+|name|String|32||Unique & Not Null|| 
+|description|String|256||Not Null|| 
+|history|Boolean|||Not Null|| 
+|place|String|32|||| 
+|time|DataTime||||| 
+|creator_id|Integer||||User.id| 
 
 Table name: EventRecord
 
