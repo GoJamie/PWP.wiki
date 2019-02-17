@@ -116,7 +116,7 @@ Description: The Event table stores the event id, creator id, and other informat
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||Primary_key|Unique|| 
-|name|String|32||Unique & Not Null|| 
+|name|String|32||Not Null|| 
 |description|String|256||Not Null|| 
 |history|Boolean|||Not Null|| 
 |place|String|32|||| 
