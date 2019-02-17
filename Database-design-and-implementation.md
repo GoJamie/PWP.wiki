@@ -142,7 +142,7 @@ Description: The User table stores the user id, user name, user location and use
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||primary_key|Unique & Not Null|| 
 |picture|String|256|||| 
-|name|String|32||Unique & Not Null|| 
+|name|String|32||Not Null|| 
 |location|String|32|||| 
 
 Table name: LoginUser
