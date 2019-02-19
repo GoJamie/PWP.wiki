@@ -298,8 +298,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All|Team work|6 hours| 
-|All||6 hours| 
-|All||6 hours| 
+|All|Nechir Salimi|6 hours| 
+|All|Bangju Wang|6 hours| 
+|All|Hao Ban|6 hours| 
 |||| 
 |||| 
