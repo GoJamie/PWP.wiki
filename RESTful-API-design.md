@@ -117,12 +117,17 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
+<<<<<<< HEAD
 |users|api/users/|Get all the users in the system|
 |user item|api/users/{user}/|Get the user|
 |events by user|api/users/{user}/events/|Get all events by user|
 |event by user|api/users/{user}/events/{event}/|Get event by user|
 |users by event|api/events/{event}/users/|Get all users in event|
 |event item|api/events/{event}/|Get the event|
+=======
+|Resource Name 2       |              |                      |
+|Resource Name 2       |              |                      |
+>>>>>>> 35f1aef084da20b5493efc21cc97d6cd2a9d53e7
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -167,7 +172,7 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1||||||
+|Resource Name 1|X|X||||
 |Resource Name 2||||||
 |Resource Name 3||||||
 |Resource Name 4||||||
