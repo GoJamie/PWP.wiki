@@ -167,11 +167,15 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|X|X||||
-|Resource Name 2||||||
-|Resource Name 3||||||
-|Resource Name 4||||||
-|Resource Name 5||||||
+|users|X|||X||
+|user item|X|X||X|X|
+|events by user|X|||||
+|event by user|X|X||X|X|
+|users by event|X||||X|
+|event item|X|||||
+
+
+
 
 :pencil2: *Do not forget to include the sequence diagram*
 
