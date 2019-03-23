@@ -168,7 +168,7 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |users|X|||X||
-|user item|X|X||X|X|
+|user item|X|X|||X|
 |events by user|X|||||
 |event by user|X|X||X|X|
 |users by event|X||||X|
