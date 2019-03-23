@@ -163,7 +163,7 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|×|×||||
+|Resource Name 1|X|X||||
 |Resource Name 2||||||
 |Resource Name 3||||||
 |Resource Name 4||||||
