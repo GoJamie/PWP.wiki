@@ -304,9 +304,9 @@ You can get a maximum of 8 points in this section:
 
 In our Event API, we think our API meets REST principles.
 
-Addressability: The access of resource is by url. The url for each resourse has been shown as the first table. For example, we can access resourse **user item** by **api/users/{user}/**. If we want access the information of user whose id is 123, we can get it from the url api/users/123/. For the modification of resourses, we can add action GET/PUT/POST/DELETE in HTTP protocol.
+Addressability: The access of resource is by url. The url for each resourse has been shown as the first table. For example, we can access resourse **user item** by **api/users/{user}/**. If we want access the information of user whose id is 123, we can get it from the url api/users/123/. 
 
-Uniform interface: 
+Uniform interface: We have the same interface for ios system, andrid system and windows. At first, for the modification of resourses, we can add action GET/PUT/POST/DELETE in HTTP protocol. And then, we transfer text through JSON format. Finally, we use HTTP Status Code to transfer statement of server. For example, we use the code 200 to represent success.
 
 Connectedness: For each resource, we can get it by others. All resources are connected together, no resources are isolated. For example, if we want to add a new event, it must have a user as the creator.
 
