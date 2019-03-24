@@ -306,7 +306,11 @@ In our Event API, we think our API meets REST principles.
 
 Addressability: The access of resource is by url. The url for each resourse has been shown as the first table. For example, we can access resourse **user item** by **api/users/{user}/**. If we want access the information of user whose id is 123, we can get it from the url api/users/123/. For the modification of resourses, we can add action GET/PUT/POST/DELETE in HTTP protocol.
 
+Uniform interface: 
 
+Connectedness: For each resource, we can get it by others. All resources are connected together, no resources are isolated. For example, if we want to add a new event, it must have a user as the creator.
+
+Statlessness: In our API, we never store users' state in our session. Users can choose cookie to save their username and passpord. When user sends a request, the request should include the statement of itself. It means we can use different server to solve the request of each user when we get a new request. All the requested URLs are sufficient to be served without depending on previous requests. That's statelessness in our API.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
