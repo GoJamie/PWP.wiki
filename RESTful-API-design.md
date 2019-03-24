@@ -126,7 +126,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*
-
+![State machine diagram](https://github.com/GoJamie/PWP/blob/master/PWP%20deadline%203.png)
 
 
 ## Uniform interface
