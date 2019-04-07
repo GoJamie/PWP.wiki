@@ -118,6 +118,7 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |users|api/users/|Get all the users in the system|
+|events|api/events/|Get all the events in the system|
 |user item|api/users/{user}/|Get the user|
 |events by user|api/users/{user}/events/|Get all events by user|
 |event by user|api/users/{user}/events/{event}/|Get event by user|
@@ -168,6 +169,7 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |users|X|||X||
+|events|X|||||
 |user item|X|X|||X|
 |events by user|X|||||
 |event by user|X|X||X|X|
