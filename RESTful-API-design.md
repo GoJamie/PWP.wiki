@@ -310,9 +310,9 @@ Addressability: The access of resource is by url. The url for each resourse has 
 
 Uniform interface: We have the same interface for ios system, andrid system and windows. At first, for the modification of resourses, we can add action GET/PUT/POST/DELETE in HTTP protocol. And then, we transfer text through JSON format. Finally, we use HTTP Status Code to transfer statement of server. For example, we use the code 200 to represent success.
 
-Connectedness: For each resource, we can get it by others. All resources are connected together, no resources are isolated. For example, if we want to add a new event, it must have a user as the creator.
+Connectedness: For each resource, we can get it by others. All resources are connected together, no resources are isolated. For example, we can find all event collection and information of event item by users.
 
-Statlessness: In our API, we never store users' state in our session. Users can choose cookie to save their username and passpord. When user sends a request, the request should include the statement of itself. It means we can use different server to solve the request of each user when we get a new request. All the requested URLs are sufficient to be served without depending on previous requests. That's statelessness in our API.
+Statlessness: In our API, we never store users' state in our session and our API has a separate interface. When user sends a request, the request should include the statement of itself. It means we can use different server to solve the request of each user when we get a new request. All the requested URLs are sufficient to be served without depending on previous requests. That's statelessness in our API.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
