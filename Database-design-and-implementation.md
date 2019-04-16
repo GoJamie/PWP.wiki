@@ -118,9 +118,9 @@ Description: The Event table stores the event.id, creator_id, and other informat
 |id|Integer||Primary_key|Unique|| 
 |name|String|32||Not Null|| 
 |description|String|256|Information about this event|Not Null|| 
-|history|Boolean||False means not start|Not Null|| 
 |place|String|32|||| 
 |time|DataTime||||| 
+|creator|String|32|||| 
 |creator_id|Integer||Foreign_key||User.id| 
 
 Table name: Joinedusers
