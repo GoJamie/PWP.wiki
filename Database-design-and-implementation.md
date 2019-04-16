@@ -120,7 +120,6 @@ Description: The Event table stores the event.id, creator_id, and other informat
 |description|String|256|Information about this event|Not Null|| 
 |place|String|32|||| 
 |time|DataTime||||| 
-|creator|String|32|||| 
 |creator_id|Integer||Foreign_key||User.id| 
 
 Table name: Joinedusers
