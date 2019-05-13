@@ -271,7 +271,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTful Client         | Team work            |4 hours                    |
-|Client design          | Team work            |3 hours                    |
+|RESTful Client         | Team work            |7 hours                    |
+|Client design          | Team work            |6 hours                    |
 |Client implementation          | Team work            |5 hours                    |
 |          |             |                    |
