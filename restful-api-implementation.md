@@ -200,8 +200,8 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTful API implementation|Team work|15.5 hours| 
-|RESTful API testing|Team work|24.5 hours| 
+|RESTful API implementation|Team work|25.5 hours| 
+|RESTful API testing|Team work|34.5 hours| 
 |Documentation|Team work|1 hours| 
 |||| 
 |||| 
