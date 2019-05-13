@@ -316,7 +316,7 @@ Statlessness: In our API, we never store users' state in our session and our API
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API design          |bangju wang             | 6 hours                   |
-|REST conformance         |Hao Ban           |  6 hours                  |
-|Resources and relations          |Nechir             |  6 hours                  |
+|API design          |bangju wang             | 8 hours                   |
+|REST conformance         |Hao Ban           |  8 hours                  |
+|Resources and relations          |Nechir             |  8 hours                  |
 |          |             |                    |
