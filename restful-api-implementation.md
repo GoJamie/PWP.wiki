@@ -202,6 +202,6 @@ In this section you can get a maximum of <strong>14</strong> points:
 |:------: |:----------:|:----------------:|
 |RESTful API implementation|Team work|25.5 hours| 
 |RESTful API testing|Team work|34.5 hours| 
-|Documentation|Team work|1 hours| 
+|Documentation|Team work|2 hours| 
 |||| 
 |||| 
