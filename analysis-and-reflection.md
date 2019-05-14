@@ -235,7 +235,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Improve and modify|Team work|6 hours| 
+|Improve and modify|Team work|1 hours| 
 |||| 
 |||| 
 |||| 
