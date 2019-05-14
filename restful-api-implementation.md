@@ -75,6 +75,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|event collection|X|||||
+|event item|X|X||||
+|events by user|X|||||
+|join event||X|||X|
+|user collection|X|||X||
+|user item|X|X|||X|
+
+|user login||||X||
+
 
 
 
