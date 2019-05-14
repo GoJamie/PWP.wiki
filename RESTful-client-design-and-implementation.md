@@ -193,7 +193,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-
+![Workflow](https://github.com/GoJamie/PWP/blob/master/pictures/workflow.jpg)
 ## Client implementation
 
 ---
