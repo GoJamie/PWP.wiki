@@ -76,7 +76,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+For Restful API, we may redesign our database model by using a better structure and deleting useless attributes. Also, the relation between resources also need to be redesigned and improved since it's a little complicated.
+
+For client, we can implement more functions to use all the interface our Restful API gives since we only implement 1 GET, 1 POST, 1 PUT, 1 DELETE for current client.
 
 
 
@@ -115,8 +117,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
-
+We would do the documentation more carefully. Since the we do implementation after the documentation, we have to do lots of update afterwards. In the project, we learned that this is really not a good way and documentation also includes design work in some degree.
 
 
 ## Comments about the project
@@ -154,7 +155,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+We think the most difficult part of this project is to design the API properly. During the implementation, we kept finding some inappropriate design and had to reconsider and update it.
+
+We think the whole project process is not easy, including design, documentation, implementation and testing since we are all new to the web techniques.
 
 
 
@@ -192,7 +195,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+For beginners like us, maybe a little more introduction lectures would be better way to get into the project faster.  
 
 # Project management
 ---
