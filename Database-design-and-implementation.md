@@ -157,7 +157,7 @@ Description: The LoginUser table stores the id, username and password_hash. The 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![Database](https://github.com/GoJamie/PWP/blob/master/database_model.PNG)
+![Database](https://github.com/GoJamie/PWP/blob/master/pictures/database_model.PNG)
 
 ## Database implementation
 ---
