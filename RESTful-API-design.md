@@ -179,7 +179,7 @@ ___
 
 
 :pencil2: *Do not forget to include the sequence diagram*
-![Sequence Diagram](https://github.com/GoJamie/PWP/blob/master/sequence%20.png)
+![Sequence diagram](https://github.com/GoJamie/PWP/blob/master/pictures/sequence%20.png)
 
 ## API design
 
