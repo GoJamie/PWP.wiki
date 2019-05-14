@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 ![Use Case Diagram](https://github.com/GoJamie/PWP/blob/master/pictures/Usecase.jpg)
-
+In the client, we implement 6 different functions, including 4 methods post, put, post and delete. We also implement the identification things by log in and log out. 
 
 ## Client design
 ### GUI layout
