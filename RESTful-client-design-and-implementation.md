@@ -268,7 +268,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![Edit User](https://github.com/GoJamie/PWP/blob/master/pictures/edit_user.PNG)
+![Event List](https://github.com/GoJamie/PWP/blob/master/pictures/event_list.PNG)
+![Event Page](https://github.com/GoJamie/PWP/blob/master/pictures/event_page.PNG)
+![User Page](https://github.com/GoJamie/PWP/blob/master/pictures/user_page.PNG)
+![After Delete User](https://github.com/GoJamie/PWP/blob/master/pictures/after_delete_user.PNG)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
