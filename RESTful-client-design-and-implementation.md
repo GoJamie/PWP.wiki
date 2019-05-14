@@ -115,7 +115,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*
-
+![Use Case Diagram](https://github.com/GoJamie/PWP/blob/master/pictures/Usecase.jpg)
 
 
 ## Client design
