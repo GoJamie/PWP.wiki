@@ -251,7 +251,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 
-:pencil2: <strong>https://event24.docs.apiary.io/#</strong>
+:pencil2: <strong>https://eventhuboulu.docs.apiary.io/#</strong>
 
 
 
